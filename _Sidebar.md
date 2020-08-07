@@ -1,5 +1,5 @@
 [Home](Home)
 
-[MobCollector](MobCollector)
-[MobCartridge](MobCartridge)
-[MobSpawner](MobSpawner)
+* [MobCollector](MobCollector)
+* [MobCartridge](MobCartridge)
+* [MobSpawner](MobSpawner)
