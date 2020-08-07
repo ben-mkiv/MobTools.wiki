@@ -15,7 +15,7 @@ when holding a MobSpawner, and facing any block in the world, the color of the m
 
 * green: mob spawner can make use of maximal radius, and its 1 block space between spawnarea and chunkborder to place a wall around the spawn area
 * orange: mob spawner can make use of maximal radius, but mobs could travel to neighboring chunks
-* red: mob spawner radius will be decreased when placed
+* red: mob spawner radius will be decreased when placed, and mobs could travel to neighboring chunks
 
 ---
 ### Recipe
