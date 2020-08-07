@@ -11,7 +11,7 @@
 
 ---
 ### Placement
-when holding a MobSpawner, and facing any block in the world, the color of the middle indicates the quality of the current position
+when holding a MobSpawner, and facing any block in the world, the color of the middle indicates the quality of the current position (press `F3 + g` to enable/disable the chunk grid)
 
 * green: mob spawner can make use of maximal radius, and its 1 block space between spawnarea and chunkborder to place a wall around the spawn area
 * orange: mob spawner can make use of maximal radius, but mobs could travel to neighboring chunks
