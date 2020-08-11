@@ -27,7 +27,6 @@ when holding a MobSpawner, and facing any block in the world, the color of the m
 * 1x Block of Redstone
 * 1x Netherite Ingot
 
----
 ## Upgrades
 
 ### Speed Upgrade
