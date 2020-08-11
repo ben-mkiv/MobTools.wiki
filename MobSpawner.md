@@ -1,4 +1,4 @@
-## MobSpawner
+# MobSpawner
 * can replicate/spawn mobs from a [MobCartridge](MobCartridge)
 * uses Forge Energy by default (can be disabled in the config)
 * default spawn cost is `10FE * mob health` (can be configured)
@@ -10,7 +10,7 @@
 
 
 ---
-### Placement
+## Placement
 when holding a MobSpawner, and facing any block in the world, the color of the middle indicates the quality of the current position (press `F3 + g` to enable/disable the chunk grid)
 
 * green: mob spawner can make use of maximal radius, and its 1 block space between spawnarea and chunkborder to place a wall around the spawn area
@@ -18,9 +18,29 @@ when holding a MobSpawner, and facing any block in the world, the color of the m
 * red: mob spawner radius will be decreased when placed, and mobs could travel to neighboring chunks
 
 ---
-### Recipe
+## Recipe
 ![MobSpawner](https://i.imgur.com/RwcnK4y.png)
 * 6x Iron Bars
 * 1x Block of Iron
 * 1x Block of Redstone
 * 1x Netherite Ingot
+
+---
+## Upgrades
+
+### Speed Upgrade
+allows to set a lower tick delay between spawn waves
+
+![](https://i.imgur.com/HGNNlbj.png)
+
+### Range Upgrade
+allows to set a larger spawn radius 
+* 4x Iron Ingot
+* 4x Iron Bars
+* 1x Block of Redstone
+
+
+![](https://i.imgur.com/kWVw6Um.png)
+* 4x String
+* 4x Iron Bars
+* 1x Ender Pearl
