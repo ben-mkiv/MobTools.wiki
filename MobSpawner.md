@@ -18,7 +18,9 @@ when holding a MobSpawner, and facing any block in the world, the color of the m
 * red: mob spawner radius will be decreased when placed, and mobs could travel to neighboring chunks
 
 ---
-## Recipe
+## Recipes
+### MobSpawner
+
 ![MobSpawner](https://i.imgur.com/RwcnK4y.png)
 * 6x Iron Bars
 * 1x Block of Iron
