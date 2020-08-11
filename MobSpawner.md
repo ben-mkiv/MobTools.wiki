@@ -31,13 +31,14 @@ when holding a MobSpawner, and facing any block in the world, the color of the m
 ### Speed Upgrade
 allows to set a lower tick delay between spawn waves
 
-![](https://i.imgur.com/HGNNlbj.png)
 
-### Range Upgrade
-allows to set a larger spawn radius 
+![](https://i.imgur.com/HGNNlbj.png)
 * 4x Iron Ingot
 * 4x Iron Bars
 * 1x Block of Redstone
+
+### Range Upgrade
+allows to set a larger spawn radius 
 
 
 ![](https://i.imgur.com/kWVw6Um.png)
